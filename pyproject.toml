@@ -8,6 +8,9 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "dpaste-magic>=0.3.0",
+    "pandas<3.0",
+    "pyarrow>=26.0.1",
     "pyspark>=4.3.0",
 ]
 
