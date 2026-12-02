@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexer","timestamp":1796222654033,"sparkVersion":"4.3.0","uid":"StringIndexer_09434e875998","paramMap":{"inputCol":"Sex","outputCol":"n_sex"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_09434e875998__output","stringOrderType":"frequencyDesc"}}

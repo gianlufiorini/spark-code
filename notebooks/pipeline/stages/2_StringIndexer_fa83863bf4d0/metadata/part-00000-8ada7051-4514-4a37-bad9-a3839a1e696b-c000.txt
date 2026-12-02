@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexer","timestamp":1796222654199,"sparkVersion":"4.3.0","uid":"StringIndexer_fa83863bf4d0","paramMap":{"inputCol":"Embarked","outputCol":"n_embarked"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_fa83863bf4d0__output","stringOrderType":"frequencyDesc"}}
